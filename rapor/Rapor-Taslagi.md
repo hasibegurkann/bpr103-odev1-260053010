@@ -27,7 +27,7 @@ Menüde arama yapılabilir, ürünler sepete eklenebilir ve sepet toplamı hesap
 Açık renkli, ferah bir tasarım tercih edilmiştir. CSS medya sorguları ile küçük ekranlara uyum sağlanır.
 
 ## Test ve ekran görüntüleri
-Buraya kendi bilgisayarınızda aldığınız ana sayfa (masaüstü ve mobil), menü/sepet, hakkımızda ve iletişim sayfalarının ekran görüntülerini ekleyin.
+
 
 ## Yapay zekâ kullanım beyanı
 Bu projede fikir geliştirme, kod örnekleri oluşturma ve hata ayıklama aşamalarında yapay zekâ desteğinden yararlanılmıştır. Teslimden önce kodu inceleyip anlamanız, gerekli düzenlemeleri kendiniz yapmanız ve dersin akademik dürüstlük kurallarına uygun hareket etmeniz gerekir.
